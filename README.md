@@ -8,6 +8,7 @@
 
 ## Què funciona
 La llista arrenca amb 2 denúncies *dummies* en memòria (`ArrayList`) i manté totes les noves mentre el servidor està encès. Si envio una denúncia vàlida per `POST`, retorna `201` i apareix al `GET` (`200`). Si falta algun camp, retorna `400`. Les dues rutes es poden provar des de Swagger.
+Per arrencar el backend: `mvn compile exec:java`. Swagger: `http://localhost:8080/swagger/index.html`. El login requereix carregar `db/schema.sql` (usuari de prova `admin`/`1234`), però `/issue` funciona en memòria sense MariaDB.
 
 ## Què queda pendent
 Cap tasca de l'EJ4. 

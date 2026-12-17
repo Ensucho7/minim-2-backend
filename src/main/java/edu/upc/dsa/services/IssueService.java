@@ -10,7 +10,7 @@ import javax.ws.rs.core.Response;
 import java.util.ArrayList;
 import java.util.List;
 
-//implementació del rest API amb singleton i DTO.
+//implementació del rest API amb singleton.
 
 @Singleton
 @Api(value = "/issue")
