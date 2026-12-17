@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1425" />
+    <title>Perfil | EETAC Escape</title>
+    <link rel="stylesheet" href="css/escape.css" />
+    <script src="js/common.js" defer></script>
+    <script src="js/home.js" defer></script>
+    <script src="js/visuals.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="home.html"
+        ><span class="brand-mark">↗</span
+        ><span>EETAC<span class="brand-light"> ESCAPE</span></span></a
+      >
+      <nav aria-label="Navegació principal">
+        <a class="active" aria-current="page" href="home.html">Perfil</a
+        ><a href="shop.html">Botiga</a><a href="inventory.html">Inventari</a
+        ><a href="ranking.html">Classificació</a>
+      </nav>
+      <a id="sessionLink" class="session-link" href="index.html"
+        >Inicia la sessió</a
+      >
+    </header>
+    <main class="page">
+      <section class="page-heading">
+        <div>
+          <p class="eyebrow">CENTRE D'OPERACIONS</p>
+          <h1>La teva pròxima missió<br />t'espera.</h1>
+          <p class="muted">
+            Prepara el teu equip. Cada assignatura obre una nova porta.
+          </p>
+        </div>
+        <img
+          class="heading-art"
+          src="assets/fragment.png"
+          alt="Fragment d'energia del campus"
+        />
+      </section>
+      <dl id="profile" class="stats">
+        <div>
+          <dt>Jugador</dt>
+          <dd id="profileName">—</dd>
+        </div>
+        <div>
+          <dt>Saldo disponible</dt>
+          <dd><span id="profileEcts">—</span> <small>ECTS</small></dd>
+        </div>
+        <div>
+          <dt>Nivell actual</dt>
+          <dd><span id="currentLevel">—</span> <small>/ 6</small></dd>
+        </div>
+      </dl>
+      <div class="dashboard-grid">
+        <section class="panel">
+          <p class="eyebrow">RUTA D'ESCAPADA</p>
+          <h2>Tria el teu repte</h2>
+          <div class="mission-strip">
+            <span>MV</span><span>CESA</span><span>INFO</span><span>ERM</span
+            ><span>ER</span><span>EG</span>
+          </div>
+          <form id="levelForm">
+            <fieldset disabled>
+              <div class="form-group">
+                <label for="level">Selecciona un nivell</label
+                ><select id="level" name="level" required></select>
+              </div>
+              <button class="btn primary" type="submit">
+                Inicialitza el nivell <span aria-hidden="true">↗</span>
+              </button>
+            </fieldset>
+          </form>
+          <p id="status" role="status" aria-live="polite"></p>
+        </section>
+        <a href="shop.html" class="quick-card"
+          ><img src="assets/cafe.png" alt="Cafè energètic" />
+          <div>
+            <p class="eyebrow">EQUIPA'T</p>
+            <h2>Un cafè.<br />Mil possibilitats.</h2>
+            <span class="text-link">Explora la botiga ↗</span>
+          </div></a
+        >
+      </div>
+    </main>
+  </body>
+</html>
